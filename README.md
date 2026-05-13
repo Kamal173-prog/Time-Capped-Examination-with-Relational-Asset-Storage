@@ -1,0 +1,2 @@
+# Time-Capped-Examination-with-Relational-Asset-Storage
+The Synchronous Assessment Framework is a desktop-based solution engineered in Java to handle the complexities of real-time academic evaluations. Its core, the application utilizes the Abstract Window Toolkit to deliver a distraction-free graphical interface, while a sophisticated Multithreading architecture manages a background "Watchdog" timer.
